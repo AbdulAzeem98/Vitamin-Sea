@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart | FoodApp</title>
+  <link rel="stylesheet" href="Cart.css" />
+</head>
+<body>
+  <div class="navbar">
+    <div class="logo">FoodApp</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Restaurants</a>
+      <a href="#">Menu</a>
+      <a href="#">Cart</a>
+      <a href="#">Profile</a>
+    </div>
+  </div>
+
+  <div class="checkout-container">
+    <div class="left-section">
+      <div class="step active">
+        <div class="icon">👤</div>
+        <div class="step-details">
+          <h3>Account</h3>
+          <p>To place your order, log in to your existing account or sign up.</p>
+          <div class="auth-buttons">
+            <button class="login">LOG IN</button>
+            <button class="signup">SIGN UP</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="icon">📍</div>
+        <div class="step-details">
+          <h3>Delivery address</h3>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="icon">💳</div>
+        <div class="step-details">
+          <h3>Payment</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="right-section">
+      <div class="restaurant-info">
+        <img src="https://source.unsplash.com/60x60/?indian-food" alt="restaurant logo" />
+        <div>
+          <h3>Hotel Sai Nath & Sai Restaurant</h3>
+          <p>Chhindwara Locality</p>
+        </div>
+      </div>
+
+      <div class="cart-items">
+        <div class="item">
+          <span>Special Thali</span>
+          <div class="quantity">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+          </div>
+          <span>₹250</span>
+        </div>
+        <div class="item">
+          <span>Special Dal Khichdi</span>
+          <div class="quantity">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+          </div>
+          <span>₹200</span>
+        </div>
+        <div class="item">
+          <span>Masala Dosa</span>
+          <div class="quantity">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+          </div>
+          <span>₹100</span>
+        </div>
+      </div>
+
+      <div class="note-box">
+        <p><strong>Any suggestions?</strong> We will pass it on...</p>
+      </div>
+
+      <div class="delivery-options">
+        <label><input type="checkbox" /> Opt in for No-contact Delivery</label>
+        <p class="note">Unwell, or avoiding contact? Please select no-contact delivery.</p>
+      </div>
+
+      <div class="bill-summary">
+        <h4>Bill Details</h4>
+        <div class="bill-row">
+          <span>Item Total</span><span>₹550</span>
+        </div>
+        <div class="bill-row">
+          <span>Delivery Fee | 11.3 kms</span><span>₹96</span>
+        </div>
+        <div class="bill-row">
+          <span>GST & Other Charges</span><span>₹39.30</span>
+        </div>
+        <hr />
+        <div class="bill-total">
+          <strong>TO PAY</strong><strong>₹685</strong>
+        </div>
+      </div>
+
+      <div class="cancellation-note">
+        <p>
+          <strong>Review your order and address details to avoid cancellations</strong><br />
+          Note: Please ensure your address and order details are correct. This order,
+          if cancelled, is non-refundable.
+        </p>
+        <a href="#">Read policy</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

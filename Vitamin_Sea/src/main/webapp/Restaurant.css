@@ -1,0 +1,121 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+.navbar {
+  background-color: #ffffff;
+  padding: 15px 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ff4d4f;
+}
+
+.navbar .nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar .nav-links a:hover {
+  color: #ff4d4f;
+}
+
+.container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+/* Grid with 3 restaurants per row */
+.restaurant-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Remove underline and inherit color for all links in restaurant grid */
+.restaurant-grid a {
+  text-decoration: none !important;
+  color: inherit !important;
+  display: block; /* Make the whole card clickable */
+}
+
+/* Restaurant Card Styling */
+.restaurant-card {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.restaurant-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Padding for the restaurant info section */
+.restaurant-info {
+  padding: 15px;
+}
+
+/* Restaurant Name Bold */
+.restaurant-name {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* Other restaurant info fields normal weight, no underline */
+.restaurant-location,
+.restaurant-delivery-time,
+.restaurant-cuisine-type,
+.restaurant-rating {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 4px;
+  text-decoration: none !important;
+  font-weight: normal !important;
+  color: inherit !important;
+}
+
+/* Rating color */
+.restaurant-rating {
+  color: #ff9529;
+  font-weight: bold;
+}
